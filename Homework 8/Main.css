@@ -1,0 +1,16 @@
+div.blueColor{
+	font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+	color: blue;
+}
+
+div.redColor{
+	font-family: fantasy;
+	color: red;
+	font-size:24px;
+}
+
+ #specificColor{
+        color:hotpink;
+        font-family:verdana;
+        font-size:60px;
+    }
